@@ -1,0 +1,6 @@
+{
+  "name": "Project Memory",
+  "description": "Local conversation continuity platform for importing, parsing, and preserving structured project memory from ChatGPT, Claude, Gemini, and other conversations without AI API keys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

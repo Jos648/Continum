@@ -1,0 +1,464 @@
+{"id": "az_001", "lang": "az", "label": "DECISION", "split": "holdout", "text": "Qərar verdik, Room istifadə edəcəyik."}
+{"id": "az_002", "lang": "az", "label": "DECISION", "split": "holdout", "text": "Qerar verdik SQLite istifade edeceyik."}
+{"id": "az_003", "lang": "az", "label": "DECISION", "split": "dev", "text": "Bundan sonra Kotlin istifadə edəcəyik."}
+{"id": "az_004", "lang": "az", "label": "DECISION", "split": "dev", "text": "Firebase əvəzinə lokal baza seçdik."}
+{"id": "az_005", "lang": "az", "label": "DECISION", "split": "dev", "text": "SQLite evezine Room isledeceyik."}
+{"id": "az_006", "lang": "az", "label": "DECISION", "split": "dev", "text": "Retrofit-dən Ktor-a keçdik."}
+{"id": "az_007", "lang": "az", "label": "DECISION", "split": "dev", "text": "XML-dan Compose-a kecdik."}
+{"id": "az_008", "lang": "az", "label": "DECISION", "split": "holdout", "text": "Razılaşdıq ki, bütün testlər GitHub Actions-da işləsin."}
+{"id": "az_009", "lang": "az", "label": "DECISION", "split": "dev", "text": "Razilasdiq, offline rejim esas olacaq."}
+{"id": "az_010", "lang": "az", "label": "DECISION", "split": "holdout", "text": "Qərarlaşdırdıq ki, PDF ixracı növbəti mərhələdə olsun."}
+{"id": "az_011", "lang": "az", "label": "DECISION", "split": "holdout", "text": "Qerara aldiq ki, sade arxitektura qorunsun."}
+{"id": "az_012", "lang": "az", "label": "DECISION", "split": "holdout", "text": "Köhnə parseri yeni modul ilə əvəz etdik."}
+{"id": "az_013", "lang": "az", "label": "DECISION", "split": "dev", "text": "Bulud sinxronizasiyasından imtina etdik, lokal qalırıq."}
+{"id": "az_014", "lang": "az", "label": "DECISION", "split": "dev", "text": "Artıq Volley yerinə OkHttp istifadə edəcəyik."}
+{"id": "az_015", "lang": "az", "label": "DECISION", "split": "dev", "text": "Bunun üçün MVVM arxitekturasını seçdik."}
+{"id": "az_016", "lang": "az", "label": "DECISION", "split": "dev", "text": "Qərara aldıq: heç bir API açarı saxlamayaq."}
+{"id": "az_017", "lang": "az", "label": "DECISION", "split": "dev", "text": "Əgər internet yoxdursa, lokal keşi istifadə edəcəyik."}
+{"id": "az_018", "lang": "az", "label": "DECISION", "split": "dev", "text": "Eger fayl boyukdurse, parcalayib oxuyacağıq."}
+{"id": "az_019", "lang": "az", "label": "DECISION", "split": "dev", "text": "Son seçimimiz PostgreSQL oldu."}
+{"id": "az_020", "lang": "az", "label": "DECISION", "split": "dev", "text": "Davam etmək üçün SQLite seçdik."}
+{"id": "az_021", "lang": "az", "label": "TASK", "split": "holdout", "text": "Login səhifəsini əlavə et."}
+{"id": "az_022", "lang": "az", "label": "TASK", "split": "dev", "text": "Login sehifesini elave et."}
+{"id": "az_023", "lang": "az", "label": "TASK", "split": "dev", "text": "Claude parserini düzəltmək lazımdır."}
+{"id": "az_024", "lang": "az", "label": "TASK", "split": "dev", "text": "Testler elave olunmalidir."}
+{"id": "az_025", "lang": "az", "label": "TASK", "split": "dev", "text": "Sənədləri yenilə."}
+{"id": "az_026", "lang": "az", "label": "TASK", "split": "dev", "text": "Köhnə faylı sil."}
+{"id": "az_027", "lang": "az", "label": "TASK", "split": "dev", "text": "Bu hissəni yoxla."}
+{"id": "az_028", "lang": "az", "label": "TASK", "split": "dev", "text": "İdxal düyməsini yarat."}
+{"id": "az_029", "lang": "az", "label": "TASK", "split": "dev", "text": "PDF oxuyucunu hazırlamaq gərəkdir."}
+{"id": "az_030", "lang": "az", "label": "TASK", "split": "dev", "text": "Axtarış funksiyasını əlavə edə bilərsən?"}
+{"id": "az_031", "lang": "az", "label": "TASK", "split": "holdout", "text": "Zəhmət olmasa bu xətanı yoxlaya bilərsiniz?"}
+{"id": "az_032", "lang": "az", "label": "TASK", "split": "dev", "text": "Xəta mesajını ekranda göstərmək lazımdır."}
+{"id": "az_033", "lang": "az", "label": "TASK", "split": "holdout", "text": "Xeta emali modulunu elave et."}
+{"id": "az_034", "lang": "az", "label": "TASK", "split": "dev", "text": "Xəta loqlarını saxlamaq istəyirəm."}
+{"id": "az_035", "lang": "az", "label": "TASK", "split": "dev", "text": "Bug hesabatı səhifəsini yaratmaq lazımdır."}
+{"id": "az_036", "lang": "az", "label": "TASK", "split": "dev", "text": "Xəta səhifəsi üçün dizayn hazırlamalıyıq."}
+{"id": "az_037", "lang": "az", "label": "TASK", "split": "dev", "text": "Əgər login uğursuz olsa, yenidən cəhd et düyməsi əlavə et."}
+{"id": "az_038", "lang": "az", "label": "TASK", "split": "holdout", "text": "Eger JSON xarabdirsa, xeberdarliq goster."}
+{"id": "az_039", "lang": "az", "label": "TASK", "split": "dev", "text": "Şəbəkə kəsiləndə, əgər sorğu gözləyirsə, vaxtı uzat."}
+{"id": "az_040", "lang": "az", "label": "TASK", "split": "dev", "text": "Birləşdir düyməsini sabah hazırlayacağıq."}
+{"id": "az_041", "lang": "az", "label": "TASK", "split": "dev", "text": "Export funksiyası sonra ediləcək."}
+{"id": "az_042", "lang": "az", "label": "TASK", "split": "dev", "text": "ZIP dəstəyi növbəti sprintdə olunacaq."}
+{"id": "az_043", "lang": "az", "label": "TASK", "split": "holdout", "text": "Login səhifəsi hazır deyil."}
+{"id": "az_044", "lang": "az", "label": "TASK", "split": "holdout", "text": "Hələ PDF oxumanı əlavə etmədim."}
+{"id": "az_045", "lang": "az", "label": "TASK", "split": "holdout", "text": "Parseri tam duzeltmemisik."}
+{"id": "az_046", "lang": "az", "label": "TASK", "split": "dev", "text": "Testlər hələ yazılmayıb."}
+{"id": "az_047", "lang": "az", "label": "TASK", "split": "dev", "text": "Sinxronizasiya bitməyib."}
+{"id": "az_048", "lang": "az", "label": "TASK", "split": "dev", "text": "Tema dəyişmə funksiyası tamamlanmayıb."}
+{"id": "az_049", "lang": "az", "label": "TASK", "split": "dev", "text": "Fayl yoxlaması hələ edilmədi."}
+{"id": "az_050", "lang": "az", "label": "TASK", "split": "dev", "text": "Cevirme islemi bitmeyib."}
+{"id": "az_051", "lang": "az", "label": "TASK", "split": "dev", "text": "Filter paneli əlavə olunmayıb."}
+{"id": "az_052", "lang": "az", "label": "TASK", "split": "holdout", "text": "Backup ekranını düzəlt."}
+{"id": "az_053", "lang": "az", "label": "TASK", "split": "holdout", "text": "Proqrama rus dili elave edek."}
+{"id": "az_054", "lang": "az", "label": "TASK", "split": "holdout", "text": "Dil menyusunu yenilemek lazimdir."}
+{"id": "az_055", "lang": "az", "label": "TASK", "split": "dev", "text": "Qaranlıq rejim yaratmaq istəyirik."}
+{"id": "az_056", "lang": "az", "label": "IN_PROGRESS", "split": "holdout", "text": "Parserin yeni versiyası üzərində işləyirəm."}
+{"id": "az_057", "lang": "az", "label": "IN_PROGRESS", "split": "dev", "text": "Hazırda veritabanı miqrasiyası davam edir."}
+{"id": "az_058", "lang": "az", "label": "IN_PROGRESS", "split": "dev", "text": "Indi UI dizayni uzerinde isleyirik."}
+{"id": "az_059", "lang": "az", "label": "BLOCKED", "split": "dev", "text": "APK yığımı SDK xətasına görə bloklanıb."}
+{"id": "az_060", "lang": "az", "label": "BLOCKED", "split": "holdout", "text": "Bu tapşırıq test nümunəsi gözlədiyi üçün bloklanib."}
+{"id": "az_061", "lang": "az", "label": "BLOCKED", "split": "dev", "text": "Gemini parseri real ixrac faylına qədər gözləmədədir."}
+{"id": "az_062", "lang": "az", "label": "DONE", "split": "dev", "text": "Login səhifəsi hazırdır."}
+{"id": "az_063", "lang": "az", "label": "DONE", "split": "holdout", "text": "Claude parserini düzəltdim."}
+{"id": "az_064", "lang": "az", "label": "DONE", "split": "dev", "text": "Unit testlər tamamlandı."}
+{"id": "az_065", "lang": "az", "label": "DONE", "split": "dev", "text": "Room miqrasiyası tamamlanıb."}
+{"id": "az_066", "lang": "az", "label": "DONE", "split": "holdout", "text": "PDF oxuma əlavə edildi."}
+{"id": "az_067", "lang": "az", "label": "DONE", "split": "dev", "text": "Yeni düymə əlavə etdim."}
+{"id": "az_068", "lang": "az", "label": "DONE", "split": "holdout", "text": "Axtarış artıq işləyir."}
+{"id": "az_069", "lang": "az", "label": "DONE", "split": "dev", "text": "İdxal problemsiz işləyir."}
+{"id": "az_070", "lang": "az", "label": "DONE", "split": "dev", "text": "Bu problem həll edildi."}
+{"id": "az_071", "lang": "az", "label": "DONE", "split": "dev", "text": "Xeta hell olundu."}
+{"id": "az_072", "lang": "az", "label": "DONE", "split": "dev", "text": "ZIP yoxlamasını bitirdik."}
+{"id": "az_073", "lang": "az", "label": "DONE", "split": "holdout", "text": "Kod təmizləməsini tamamladıq."}
+{"id": "az_074", "lang": "az", "label": "DONE", "split": "dev", "text": "Prompt ekranı düzgün işləyir."}
+{"id": "az_075", "lang": "az", "label": "DONE", "split": "dev", "text": "Düzəliş işlədi."}
+{"id": "az_076", "lang": "az", "label": "DONE", "split": "holdout", "text": "Dil fayllari hazirdir."}
+{"id": "az_077", "lang": "az", "label": "DONE", "split": "dev", "text": "Qeydiyyat formu duzeldi."}
+{"id": "az_078", "lang": "az", "label": "CANCEL", "split": "holdout", "text": "Bu tapşırıq ləğv edildi."}
+{"id": "az_079", "lang": "az", "label": "CANCEL", "split": "dev", "text": "Firebase inteqrasiyasını ləğv etdik."}
+{"id": "az_080", "lang": "az", "label": "CANCEL", "split": "dev", "text": "Köhnə statistika artıq lazım deyil."}
+{"id": "az_081", "lang": "az", "label": "CANCEL", "split": "dev", "text": "Avtomatik bulud yaddaşı legv olundu."}
+{"id": "az_082", "lang": "az", "label": "CANCEL", "split": "holdout", "text": "Bu düyməyə ehtiyac yoxdur."}
+{"id": "az_083", "lang": "az", "label": "ERROR", "split": "dev", "text": "PDF faylı açılmır."}
+{"id": "az_084", "lang": "az", "label": "ERROR", "split": "holdout", "text": "Export zamanı xəta verir."}
+{"id": "az_085", "lang": "az", "label": "ERROR", "split": "holdout", "text": "Tətbiq böyük faylda çökür."}
+{"id": "az_086", "lang": "az", "label": "ERROR", "split": "dev", "text": "JSON parseri səhv nəticə verir."}
+{"id": "az_087", "lang": "az", "label": "ERROR", "split": "dev", "text": "Axtarış işləmir."}
+{"id": "az_088", "lang": "az", "label": "ERROR", "split": "dev", "text": "Silmə düyməsi yenə işləmir."}
+{"id": "az_089", "lang": "az", "label": "ERROR", "split": "dev", "text": "Birləşdirmə hələ də işləmir."}
+{"id": "az_090", "lang": "az", "label": "ERROR", "split": "dev", "text": "Köhnə xəta yenidən xarab oldu."}
+{"id": "az_091", "lang": "az", "label": "ERROR", "split": "holdout", "text": "Fayl yüklənmə alınmır."}
+{"id": "az_092", "lang": "az", "label": "ERROR", "split": "dev", "text": "Room sorğusu xeta atir."}
+{"id": "az_093", "lang": "az", "label": "ERROR", "split": "holdout", "text": "Ekran fırlananda proqram bağlanır."}
+{"id": "az_094", "lang": "az", "label": "ERROR", "split": "dev", "text": "Bu kodda ciddi səhv var."}
+{"id": "az_095", "lang": "az", "label": "RISK", "split": "dev", "text": "Böyük faylda yaddaş dolması riski var."}
+{"id": "az_096", "lang": "az", "label": "RISK", "split": "dev", "text": "Bu dəyişiklik məlumat itkisi təhlükəsi yaradır."}
+{"id": "az_097", "lang": "az", "label": "RISK", "split": "dev", "text": "Açarların açıq qalması ciddi riskdir."}
+{"id": "az_098", "lang": "az", "label": "RISK", "split": "holdout", "text": "Miqrasiya səhv getsə baza korlana bilər riski mövcuddur."}
+{"id": "az_099", "lang": "az", "label": "GOAL", "split": "holdout", "text": "Məqsədimiz tam oflayn yaddaş yaratmaqdır."}
+{"id": "az_100", "lang": "az", "label": "GOAL", "split": "dev", "text": "Əsas hədəf sıfır API açarı ilə işləməkdir."}
+{"id": "az_101", "lang": "az", "label": "GOAL", "split": "dev", "text": "Meqsed: 4 dilde deqiq cixaris."}
+{"id": "az_102", "lang": "az", "label": "GOAL", "split": "dev", "text": "Hədəfimiz xətasız sürətli idxaldır."}
+{"id": "az_103", "lang": "az", "label": "NONE", "split": "holdout", "text": "Login hazırdır?"}
+{"id": "az_104", "lang": "az", "label": "NONE", "split": "dev", "text": "Hansı bazanı seçək?"}
+{"id": "az_105", "lang": "az", "label": "NONE", "split": "dev", "text": "Xəta yoxdur."}
+{"id": "az_106", "lang": "az", "label": "NONE", "split": "dev", "text": "Səhv yoxdur, hər şey qaydasındadır."}
+{"id": "az_107", "lang": "az", "label": "NONE", "split": "dev", "text": "Risk yoxdur."}
+{"id": "az_108", "lang": "az", "label": "NONE", "split": "dev", "text": "Hələ qərar vermədik."}
+{"id": "az_109", "lang": "az", "label": "NONE", "split": "holdout", "text": "Bu barədə qərara almadıq."}
+{"id": "az_110", "lang": "az", "label": "NONE", "split": "dev", "text": "Əgər vaxt qalsa baxarıq."}
+{"id": "az_111", "lang": "az", "label": "NONE", "split": "holdout", "text": "Salam, necəsən?"}
+{"id": "az_112", "lang": "az", "label": "NONE", "split": "dev", "text": "Çox sağ ol, təşəkkür edirəm."}
+{"id": "az_113", "lang": "az", "label": "NONE", "split": "holdout", "text": "Bu faylda 120 sətir var."}
+{"id": "az_114", "lang": "az", "label": "NONE", "split": "dev", "text": "Əgər istifadəçi düyməyə bassaydı nə olardı?"}
+{"id": "en_001", "lang": "en", "label": "DECISION", "split": "dev", "text": "We decided to use Room for local storage."}
+{"id": "en_002", "lang": "en", "label": "DECISION", "split": "holdout", "text": "We will use SQLite instead of Firebase."}
+{"id": "en_003", "lang": "en", "label": "DECISION", "split": "dev", "text": "Let's go with Kotlin and Jetpack Compose."}
+{"id": "en_004", "lang": "en", "label": "DECISION", "split": "holdout", "text": "We switched from Retrofit to Ktor."}
+{"id": "en_005", "lang": "en", "label": "DECISION", "split": "holdout", "text": "We migrated from XML views to Compose."}
+{"id": "en_006", "lang": "en", "label": "DECISION", "split": "dev", "text": "We chose offline-first architecture."}
+{"id": "en_007", "lang": "en", "label": "DECISION", "split": "dev", "text": "We agreed on keeping zero external dependencies."}
+{"id": "en_008", "lang": "en", "label": "DECISION", "split": "dev", "text": "We replaced Gson with a custom JSON parser."}
+{"id": "en_009", "lang": "en", "label": "DECISION", "split": "dev", "text": "We dropped cloud sync in favor of local backups."}
+{"id": "en_010", "lang": "en", "label": "DECISION", "split": "dev", "text": "We moved from Volley to OkHttp."}
+{"id": "en_011", "lang": "en", "label": "DECISION", "split": "dev", "text": "Let's use PostgreSQL rather than MySQL."}
+{"id": "en_012", "lang": "en", "label": "DECISION", "split": "holdout", "text": "We are no longer using Realm."}
+{"id": "en_013", "lang": "en", "label": "DECISION", "split": "dev", "text": "We will stick with standard JDK libraries."}
+{"id": "en_014", "lang": "en", "label": "DECISION", "split": "holdout", "text": "We picked Material 3 for the UI."}
+{"id": "en_015", "lang": "en", "label": "DECISION", "split": "dev", "text": "Decision: no INTERNET permission in the APK."}
+{"id": "en_016", "lang": "en", "label": "DECISION", "split": "dev", "text": "We'll use deterministic IDs for merging."}
+{"id": "en_017", "lang": "en", "label": "DECISION", "split": "dev", "text": "We decided to keep all original message text intact."}
+{"id": "en_018", "lang": "en", "label": "DECISION", "split": "holdout", "text": "Use SHA-256 instead of MD5 for deduplication."}
+{"id": "en_019", "lang": "en", "label": "DECISION", "split": "dev", "text": "We will use Room if offline mode is enabled."}
+{"id": "en_020", "lang": "en", "label": "DECISION", "split": "dev", "text": "We chose to defer Gemini JSON parsing until we have a sample."}
+{"id": "en_021", "lang": "en", "label": "TASK", "split": "holdout", "text": "Add a merge button to the project screen."}
+{"id": "en_022", "lang": "en", "label": "TASK", "split": "dev", "text": "Fix the CRLF code block bug."}
+{"id": "en_023", "lang": "en", "label": "TASK", "split": "holdout", "text": "Update the README with build instructions."}
+{"id": "en_024", "lang": "en", "label": "TASK", "split": "dev", "text": "Remove the unused encryption secret."}
+{"id": "en_025", "lang": "en", "label": "TASK", "split": "dev", "text": "Please add error handling for corrupt JSON files."}
+{"id": "en_026", "lang": "en", "label": "TASK", "split": "dev", "text": "We need to show a clear error message when upload fails."}
+{"id": "en_027", "lang": "en", "label": "TASK", "split": "dev", "text": "Can you add an error boundary to the prompt view?"}
+{"id": "en_028", "lang": "en", "label": "TASK", "split": "holdout", "text": "Could you build a bug reporting dialog?"}
+{"id": "en_029", "lang": "en", "label": "TASK", "split": "dev", "text": "Implement error logging for failed imports."}
+{"id": "en_030", "lang": "en", "label": "TASK", "split": "dev", "text": "We should create an error screen for empty PDFs."}
+{"id": "en_031", "lang": "en", "label": "TASK", "split": "dev", "text": "If the network fails, retry the request with backoff."}
+{"id": "en_032", "lang": "en", "label": "TASK", "split": "dev", "text": "Add a fallback parser if JSON is malformed."}
+{"id": "en_033", "lang": "en", "label": "TASK", "split": "dev", "text": "If the file is too large, stream it in chunks."}
+{"id": "en_034", "lang": "en", "label": "TASK", "split": "holdout", "text": "When the app resumes, reload the project list."}
+{"id": "en_035", "lang": "en", "label": "TASK", "split": "holdout", "text": "We need to write unit tests for the stemmer."}
+{"id": "en_036", "lang": "en", "label": "TASK", "split": "dev", "text": "You should validate ZIP paths against traversal."}
+{"id": "en_037", "lang": "en", "label": "TASK", "split": "dev", "text": "We must preserve manual edits during re-import."}
+{"id": "en_038", "lang": "en", "label": "TASK", "split": "holdout", "text": "TODO: add Turkish and Russian stop words."}
+{"id": "en_039", "lang": "en", "label": "TASK", "split": "dev", "text": "The export screen will be implemented tomorrow."}
+{"id": "en_040", "lang": "en", "label": "TASK", "split": "holdout", "text": "We are going to refactor the database layer next."}
+{"id": "en_041", "lang": "en", "label": "TASK", "split": "dev", "text": "Login screen is not done yet."}
+{"id": "en_042", "lang": "en", "label": "TASK", "split": "dev", "text": "PDF OCR is not implemented."}
+{"id": "en_043", "lang": "en", "label": "TASK", "split": "dev", "text": "The migration hasn't been tested yet."}
+{"id": "en_044", "lang": "en", "label": "TASK", "split": "dev", "text": "I haven't finished the settings screen."}
+{"id": "en_045", "lang": "en", "label": "TASK", "split": "dev", "text": "Dark mode isn't ready."}
+{"id": "en_046", "lang": "en", "label": "TASK", "split": "dev", "text": "The search filter is not fixed yet."}
+{"id": "en_047", "lang": "en", "label": "TASK", "split": "dev", "text": "Validation tests are not completed."}
+{"id": "en_048", "lang": "en", "label": "TASK", "split": "dev", "text": "Remember to mask API keys before rendering."}
+{"id": "en_049", "lang": "en", "label": "TASK", "split": "holdout", "text": "Check the Room schema version."}
+{"id": "en_050", "lang": "en", "label": "TASK", "split": "dev", "text": "Verify narrow 360dp phone layout."}
+{"id": "en_051", "lang": "en", "label": "TASK", "split": "holdout", "text": "Make sure repeated messages are preserved."}
+{"id": "en_052", "lang": "en", "label": "TASK", "split": "holdout", "text": "Please document the public API."}
+{"id": "en_053", "lang": "en", "label": "TASK", "split": "dev", "text": "We need to support C++ and C# fences."}
+{"id": "en_054", "lang": "en", "label": "TASK", "split": "dev", "text": "Add a retry button to the prompt error card."}
+{"id": "en_055", "lang": "en", "label": "TASK", "split": "dev", "text": "Have to clean up old temp files."}
+{"id": "en_056", "lang": "en", "label": "IN_PROGRESS", "split": "dev", "text": "I am currently working on the Room migration."}
+{"id": "en_057", "lang": "en", "label": "IN_PROGRESS", "split": "holdout", "text": "The parser refactor is in progress."}
+{"id": "en_058", "lang": "en", "label": "IN_PROGRESS", "split": "dev", "text": "WIP: updating the prompt builder tests."}
+{"id": "en_059", "lang": "en", "label": "BLOCKED", "split": "dev", "text": "The release APK is blocked by missing signing keys."}
+{"id": "en_060", "lang": "en", "label": "BLOCKED", "split": "dev", "text": "Gemini support is blocked waiting on a sample export."}
+{"id": "en_061", "lang": "en", "label": "BLOCKED", "split": "holdout", "text": "This task is waiting on the CI build result."}
+{"id": "en_062", "lang": "en", "label": "DONE", "split": "dev", "text": "The login screen is done."}
+{"id": "en_063", "lang": "en", "label": "DONE", "split": "holdout", "text": "I fixed the CRLF parsing bug."}
+{"id": "en_064", "lang": "en", "label": "DONE", "split": "dev", "text": "Added the new merge button."}
+{"id": "en_065", "lang": "en", "label": "DONE", "split": "holdout", "text": "Unit tests are completed."}
+{"id": "en_066", "lang": "en", "label": "DONE", "split": "holdout", "text": "Room migration is implemented."}
+{"id": "en_067", "lang": "en", "label": "DONE", "split": "dev", "text": "The export issue is resolved."}
+{"id": "en_068", "lang": "en", "label": "DONE", "split": "dev", "text": "Search works now."}
+{"id": "en_069", "lang": "en", "label": "DONE", "split": "dev", "text": "Prompt generation now works off the UI thread."}
+{"id": "en_070", "lang": "en", "label": "DONE", "split": "dev", "text": "Finished cleaning up the provider files."}
+{"id": "en_071", "lang": "en", "label": "DONE", "split": "dev", "text": "Deployed the updated workflow file."}
+{"id": "en_072", "lang": "en", "label": "DONE", "split": "holdout", "text": "Merged the deduplication patch."}
+{"id": "en_073", "lang": "en", "label": "DONE", "split": "dev", "text": "Verified the SQLite migration script."}
+{"id": "en_074", "lang": "en", "label": "DONE", "split": "dev", "text": "All 14 original tests passed and are done."}
+{"id": "en_075", "lang": "en", "label": "DONE", "split": "dev", "text": "Closed the old API key ticket."}
+{"id": "en_076", "lang": "en", "label": "DONE", "split": "holdout", "text": "HTML script stripping is ready."}
+{"id": "en_077", "lang": "en", "label": "DONE", "split": "dev", "text": "The code fence regex is fixed."}
+{"id": "en_078", "lang": "en", "label": "CANCEL", "split": "dev", "text": "Cloud sync is cancelled."}
+{"id": "en_079", "lang": "en", "label": "CANCEL", "split": "holdout", "text": "We canceled the OpenRouter integration."}
+{"id": "en_080", "lang": "en", "label": "CANCEL", "split": "dev", "text": "Drop the legacy wizard screen."}
+{"id": "en_081", "lang": "en", "label": "CANCEL", "split": "dev", "text": "We won't do server-side encryption."}
+{"id": "en_082", "lang": "en", "label": "CANCEL", "split": "holdout", "text": "No longer needed since we work locally."}
+{"id": "en_083", "lang": "en", "label": "ERROR", "split": "dev", "text": "PDF export is not working."}
+{"id": "en_084", "lang": "en", "label": "ERROR", "split": "holdout", "text": "The app crashes on large JSON files."}
+{"id": "en_085", "lang": "en", "label": "ERROR", "split": "dev", "text": "Login throws a null pointer exception."}
+{"id": "en_086", "lang": "en", "label": "ERROR", "split": "dev", "text": "Database migration failed on startup."}
+{"id": "en_087", "lang": "en", "label": "ERROR", "split": "holdout", "text": "Search doesn't work after rotating the screen."}
+{"id": "en_088", "lang": "en", "label": "ERROR", "split": "dev", "text": "The merge button is still not working."}
+{"id": "en_089", "lang": "en", "label": "ERROR", "split": "dev", "text": "Prompt builder is broken again."}
+{"id": "en_090", "lang": "en", "label": "ERROR", "split": "holdout", "text": "Parser bug corrupts Unicode characters."}
+{"id": "en_091", "lang": "en", "label": "ERROR", "split": "dev", "text": "File picker can't open nested archives."}
+{"id": "en_092", "lang": "en", "label": "ERROR", "split": "holdout", "text": "There is a regression in task status updates."}
+{"id": "en_093", "lang": "en", "label": "ERROR", "split": "dev", "text": "JSON reader throws an unexpected token error."}
+{"id": "en_094", "lang": "en", "label": "ERROR", "split": "dev", "text": "Save button fails silently."}
+{"id": "en_095", "lang": "en", "label": "RISK", "split": "dev", "text": "There is a risk of losing manual edits during overwrite."}
+{"id": "en_096", "lang": "en", "label": "RISK", "split": "holdout", "text": "Large imports pose an out-of-memory risk."}
+{"id": "en_097", "lang": "en", "label": "RISK", "split": "dev", "text": "Unescaped HTML creates an XSS danger."}
+{"id": "en_098", "lang": "en", "label": "RISK", "split": "dev", "text": "Concurrent writes could risk database lock errors."}
+{"id": "en_099", "lang": "en", "label": "GOAL", "split": "dev", "text": "Our goal is a fully offline Android app."}
+{"id": "en_100", "lang": "en", "label": "GOAL", "split": "dev", "text": "Main objective: zero API keys and zero network calls."}
+{"id": "en_101", "lang": "en", "label": "GOAL", "split": "dev", "text": "Our aim is higher F1 across four languages."}
+{"id": "en_102", "lang": "en", "label": "GOAL", "split": "holdout", "text": "The goal is reliable continuation prompts."}
+{"id": "en_103", "lang": "en", "label": "NONE", "split": "dev", "text": "Is the login screen ready?"}
+{"id": "en_104", "lang": "en", "label": "NONE", "split": "dev", "text": "Which database should we choose?"}
+{"id": "en_105", "lang": "en", "label": "NONE", "split": "dev", "text": "There are no errors in the log."}
+{"id": "en_106", "lang": "en", "label": "NONE", "split": "holdout", "text": "No problem at all."}
+{"id": "en_107", "lang": "en", "label": "NONE", "split": "holdout", "text": "No risk found during review."}
+{"id": "en_108", "lang": "en", "label": "NONE", "split": "holdout", "text": "We haven't decided yet."}
+{"id": "en_109", "lang": "en", "label": "NONE", "split": "dev", "text": "We didn't decide on the final font."}
+{"id": "en_110", "lang": "en", "label": "NONE", "split": "dev", "text": "If we had more time we might check it."}
+{"id": "en_111", "lang": "en", "label": "NONE", "split": "holdout", "text": "Hello, how are you?"}
+{"id": "en_112", "lang": "en", "label": "NONE", "split": "dev", "text": "Thanks for the quick help."}
+{"id": "en_113", "lang": "en", "label": "NONE", "split": "dev", "text": "This file contains 420 lines of text."}
+{"id": "en_114", "lang": "en", "label": "NONE", "split": "dev", "text": "What happens if the user presses back?"}
+{"id": "mix_001", "lang": "az", "label": "DECISION", "split": "dev", "text": "User: Qərar verdik ki, backend-də SQLite instead of Firebase işlədək."}
+{"id": "mix_002", "lang": "az", "label": "TASK", "split": "dev", "text": "Login ekranında error handling əlavə et."}
+{"id": "mix_003", "lang": "tr", "label": "TASK", "split": "dev", "text": "Eğer network fail ederse retry ekle."}
+{"id": "mix_004", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Перешли с Firebase на Room, offline-first əsasdır."}
+{"id": "mix_005", "lang": "en", "label": "ERROR", "split": "dev", "text": "Export crashes: xəta zamanı proqram bağlanır."}
+{"id": "mix_006", "lang": "az", "label": "DONE", "split": "holdout", "text": "Merge düyməsi artık hazır, all tests done."}
+{"id": "mix_007", "lang": "ru", "label": "TASK", "split": "holdout", "text": "Добавь error message для upload, zəhmət olmasa."}
+{"id": "mix_008", "lang": "tr", "label": "DECISION", "split": "holdout", "text": "We switched from Gson to Ktor, kullanacağız."}
+{"id": "ru_001", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Мы решили использовать Room для локальной базы."}
+{"id": "ru_002", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Будем использовать SQLite вместо Firebase."}
+{"id": "ru_003", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Перешли с Retrofit на Ktor."}
+{"id": "ru_004", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Переходим с XML на Jetpack Compose."}
+{"id": "ru_005", "lang": "ru", "label": "DECISION", "split": "holdout", "text": "Заменили Gson на собственный JSON-парсер."}
+{"id": "ru_006", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Отказались от облака в пользу офлайн-режима."}
+{"id": "ru_007", "lang": "ru", "label": "DECISION", "split": "holdout", "text": "Договорились не добавлять INTERNET разрешение."}
+{"id": "ru_008", "lang": "ru", "label": "DECISION", "split": "holdout", "text": "Выбрали архитектуру без внешних зависимостей."}
+{"id": "ru_009", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Больше не используем Realm."}
+{"id": "ru_010", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Вместо старого парсера возьмём новый модуль."}
+{"id": "ru_011", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Решили хранить оригинальный текст без изменений."}
+{"id": "ru_012", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Оставляем только четыре языка в интерфейсе."}
+{"id": "ru_013", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Принято решение убрать ENCRYPTION_SECRET."}
+{"id": "ru_014", "lang": "ru", "label": "DECISION", "split": "holdout", "text": "Если нет сети, будем использовать локальный кэш."}
+{"id": "ru_015", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Заменим старую библиотеку на чистый Kotlin."}
+{"id": "ru_016", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Выбор пал на PostgreSQL для тестов."}
+{"id": "ru_017", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Убрали провайдеры и взяли локальный разбор."}
+{"id": "ru_018", "lang": "ru", "label": "DECISION", "split": "holdout", "text": "Давай использовать SHA-256 для ключей сообщений."}
+{"id": "ru_019", "lang": "ru", "label": "DECISION", "split": "dev", "text": "Окончательно выбрали Material 3."}
+{"id": "ru_020", "lang": "ru", "label": "DECISION", "split": "holdout", "text": "Решил оставить простую структуру папок."}
+{"id": "ru_021", "lang": "ru", "label": "TASK", "split": "dev", "text": "Добавь кнопку объединения на экран проекта."}
+{"id": "ru_022", "lang": "ru", "label": "TASK", "split": "holdout", "text": "Исправь разбор блоков кода с CRLF."}
+{"id": "ru_023", "lang": "ru", "label": "TASK", "split": "holdout", "text": "Обнови документацию по сборке."}
+{"id": "ru_024", "lang": "ru", "label": "TASK", "split": "dev", "text": "Удали неиспользуемый файл шифрования."}
+{"id": "ru_025", "lang": "ru", "label": "TASK", "split": "dev", "text": "Проверь миграцию базы данных."}
+{"id": "ru_026", "lang": "ru", "label": "TASK", "split": "dev", "text": "Создай диалог подтверждения удаления."}
+{"id": "ru_027", "lang": "ru", "label": "TASK", "split": "dev", "text": "Нужно добавить обработку ошибок для битого JSON."}
+{"id": "ru_028", "lang": "ru", "label": "TASK", "split": "dev", "text": "Надо показывать понятное сообщение об ошибке."}
+{"id": "ru_029", "lang": "ru", "label": "TASK", "split": "holdout", "text": "Стоит добавить экран ошибки для пустых PDF."}
+{"id": "ru_030", "lang": "ru", "label": "TASK", "split": "holdout", "text": "Можешь сделать логирование ошибок импорта?"}
+{"id": "ru_031", "lang": "ru", "label": "TASK", "split": "dev", "text": "Можете добавить форму отчёта о баге?"}
+{"id": "ru_032", "lang": "ru", "label": "TASK", "split": "dev", "text": "Если сеть отвалится, повтори запрос."}
+{"id": "ru_033", "lang": "ru", "label": "TASK", "split": "holdout", "text": "Если файл слишком большой, читай его частями."}
+{"id": "ru_034", "lang": "ru", "label": "TASK", "split": "dev", "text": "Добавь резервный разбор, если JSON повреждён."}
+{"id": "ru_035", "lang": "ru", "label": "TASK", "split": "dev", "text": "Надо написать модульные тесты для стеммера."}
+{"id": "ru_036", "lang": "ru", "label": "TASK", "split": "dev", "text": "Нужно сохранять ручные правки при повторном импорте."}
+{"id": "ru_037", "lang": "ru", "label": "TASK", "split": "dev", "text": "Экспорт будет сделано завтра."}
+{"id": "ru_038", "lang": "ru", "label": "TASK", "split": "dev", "text": "Мы сделаем темную тему на следующей неделе."}
+{"id": "ru_039", "lang": "ru", "label": "TASK", "split": "holdout", "text": "Фильтр поиска нужно доделать позже."}
+{"id": "ru_040", "lang": "ru", "label": "TASK", "split": "dev", "text": "Задача не готово."}
+{"id": "ru_041", "lang": "ru", "label": "TASK", "split": "holdout", "text": "Тесты пока не написаны."}
+{"id": "ru_042", "lang": "ru", "label": "TASK", "split": "dev", "text": "Парсер ещё не исправлен."}
+{"id": "ru_043", "lang": "ru", "label": "TASK", "split": "dev", "text": "Я не добавил кнопку повтора."}
+{"id": "ru_044", "lang": "ru", "label": "TASK", "split": "dev", "text": "Миграция не выполнено полностью."}
+{"id": "ru_045", "lang": "ru", "label": "TASK", "split": "dev", "text": "Настройки не завершено."}
+{"id": "ru_046", "lang": "ru", "label": "TASK", "split": "holdout", "text": "Я не исправил этот баг."}
+{"id": "ru_047", "lang": "ru", "label": "TASK", "split": "dev", "text": "Очистка кэша пока не добавлена."}
+{"id": "ru_048", "lang": "ru", "label": "TASK", "split": "holdout", "text": "Поддержка ZIP не реализована."}
+{"id": "ru_049", "lang": "ru", "label": "TASK", "split": "dev", "text": "Нужно скрывать API-ключи в промпте."}
+{"id": "ru_050", "lang": "ru", "label": "TASK", "split": "dev", "text": "Надо проверить вёрстку на узком экране."}
+{"id": "ru_051", "lang": "ru", "label": "TASK", "split": "dev", "text": "Добавь поддержку C++ и C# блоков."}
+{"id": "ru_052", "lang": "ru", "label": "TASK", "split": "holdout", "text": "Исправь потерю повторяющихся сообщений."}
+{"id": "ru_053", "lang": "ru", "label": "TASK", "split": "dev", "text": "Нужно убрать все старые зависимости."}
+{"id": "ru_054", "lang": "ru", "label": "TASK", "split": "dev", "text": "Следующий шаг — прогнать тесты в CI."}
+{"id": "ru_055", "lang": "ru", "label": "TASK", "split": "dev", "text": "Обязательно защити распаковку ZIP от path traversal."}
+{"id": "ru_056", "lang": "ru", "label": "IN_PROGRESS", "split": "holdout", "text": "Сейчас работаю над новым стеммером."}
+{"id": "ru_057", "lang": "ru", "label": "IN_PROGRESS", "split": "dev", "text": "Миграция Room сейчас в процессе."}
+{"id": "ru_058", "lang": "ru", "label": "IN_PROGRESS", "split": "dev", "text": "Мы в процессе обновления переводов."}
+{"id": "ru_059", "lang": "ru", "label": "BLOCKED", "split": "dev", "text": "Сборка релизного APK заблокирована без ключа подписи."}
+{"id": "ru_060", "lang": "ru", "label": "BLOCKED", "split": "holdout", "text": "Парсер Gemini заблокировано до получения примера."}
+{"id": "ru_061", "lang": "ru", "label": "BLOCKED", "split": "dev", "text": "Задача ждёт результатов тестов в GitHub Actions."}
+{"id": "ru_062", "lang": "ru", "label": "DONE", "split": "dev", "text": "Экран входа готово."}
+{"id": "ru_063", "lang": "ru", "label": "DONE", "split": "holdout", "text": "Парсер исправлено."}
+{"id": "ru_064", "lang": "ru", "label": "DONE", "split": "holdout", "text": "Кнопка объединения добавлено."}
+{"id": "ru_065", "lang": "ru", "label": "DONE", "split": "holdout", "text": "Все тесты выполнено."}
+{"id": "ru_066", "lang": "ru", "label": "DONE", "split": "dev", "text": "Миграция сделано успешно."}
+{"id": "ru_067", "lang": "ru", "label": "DONE", "split": "dev", "text": "Поиск теперь работает."}
+{"id": "ru_068", "lang": "ru", "label": "DONE", "split": "dev", "text": "Я починил ошибку CRLF."}
+{"id": "ru_069", "lang": "ru", "label": "DONE", "split": "dev", "text": "Мы исправили дубликаты при импорте."}
+{"id": "ru_070", "lang": "ru", "label": "DONE", "split": "holdout", "text": "Задача полностью завершена."}
+{"id": "ru_071", "lang": "ru", "label": "DONE", "split": "dev", "text": "Я закончил очистку старых файлов."}
+{"id": "ru_072", "lang": "ru", "label": "DONE", "split": "dev", "text": "Мы добавили четыре языка."}
+{"id": "ru_073", "lang": "ru", "label": "DONE", "split": "dev", "text": "Промпт уже работает в фоне."}
+{"id": "ru_074", "lang": "ru", "label": "DONE", "split": "dev", "text": "Баг с заголовками закрыт."}
+{"id": "ru_075", "lang": "ru", "label": "DONE", "split": "dev", "text": "Код успешно проверен."}
+{"id": "ru_076", "lang": "ru", "label": "DONE", "split": "holdout", "text": "Фильтр HTML уже готов."}
+{"id": "ru_077", "lang": "ru", "label": "DONE", "split": "dev", "text": "Скрипт сборки готов."}
+{"id": "ru_078", "lang": "ru", "label": "CANCEL", "split": "dev", "text": "Облачная синхронизация отменено."}
+{"id": "ru_079", "lang": "ru", "label": "CANCEL", "split": "holdout", "text": "Мы отменили интеграцию с OpenRouter."}
+{"id": "ru_080", "lang": "ru", "label": "CANCEL", "split": "holdout", "text": "Старый мастер настройки больше не нужен."}
+{"id": "ru_081", "lang": "ru", "label": "CANCEL", "split": "dev", "text": "Эта кнопка не надо."}
+{"id": "ru_082", "lang": "ru", "label": "CANCEL", "split": "dev", "text": "Отказались от серверного шифрования."}
+{"id": "ru_083", "lang": "ru", "label": "ERROR", "split": "dev", "text": "PDF не работает."}
+{"id": "ru_084", "lang": "ru", "label": "ERROR", "split": "dev", "text": "Приложение падает на больших файлах."}
+{"id": "ru_085", "lang": "ru", "label": "ERROR", "split": "dev", "text": "Возникла ошибка при импорте JSON."}
+{"id": "ru_086", "lang": "ru", "label": "ERROR", "split": "holdout", "text": "После обновления поиск снова не работает."}
+{"id": "ru_087", "lang": "ru", "label": "ERROR", "split": "dev", "text": "Экспорт всё ещё не работает."}
+{"id": "ru_088", "lang": "ru", "label": "ERROR", "split": "dev", "text": "Парсер вылетает с исключением."}
+{"id": "ru_089", "lang": "ru", "label": "ERROR", "split": "dev", "text": "Проблема с кодировкой в русском тексте."}
+{"id": "ru_090", "lang": "ru", "label": "ERROR", "split": "holdout", "text": "Сбой при сохранении в базу."}
+{"id": "ru_091", "lang": "ru", "label": "ERROR", "split": "dev", "text": "Упало приложение при повороте экрана."}
+{"id": "ru_092", "lang": "ru", "label": "ERROR", "split": "holdout", "text": "В коде обнаружен критический баг."}
+{"id": "ru_093", "lang": "ru", "label": "ERROR", "split": "holdout", "text": "Кнопка сохранения не открывается."}
+{"id": "ru_094", "lang": "ru", "label": "ERROR", "split": "dev", "text": "Ошибка чтения архива ZIP."}
+{"id": "ru_095", "lang": "ru", "label": "RISK", "split": "dev", "text": "Есть риск потери ручных правок при перезаписи."}
+{"id": "ru_096", "lang": "ru", "label": "RISK", "split": "dev", "text": "Большие файлы создают опасность нехватки памяти."}
+{"id": "ru_097", "lang": "ru", "label": "RISK", "split": "holdout", "text": "Это опасное изменение схемы базы."}
+{"id": "ru_098", "lang": "ru", "label": "RISK", "split": "dev", "text": "Существует риск блокировки базы при записи."}
+{"id": "ru_099", "lang": "ru", "label": "GOAL", "split": "dev", "text": "Наша цель — полностью офлайн приложение."}
+{"id": "ru_100", "lang": "ru", "label": "GOAL", "split": "dev", "text": "Главная цель: работа без API-ключей и сервера."}
+{"id": "ru_101", "lang": "ru", "label": "GOAL", "split": "dev", "text": "Цель проекта — точное извлечение памяти на 4 языках."}
+{"id": "ru_102", "lang": "ru", "label": "GOAL", "split": "holdout", "text": "Наша цель — быстрые и надёжные промпты."}
+{"id": "ru_103", "lang": "ru", "label": "NONE", "split": "dev", "text": "Вход уже готов?"}
+{"id": "ru_104", "lang": "ru", "label": "NONE", "split": "holdout", "text": "Какую базу выбрать?"}
+{"id": "ru_105", "lang": "ru", "label": "NONE", "split": "dev", "text": "Ошибок нет."}
+{"id": "ru_106", "lang": "ru", "label": "NONE", "split": "dev", "text": "Нет ошибок в логах."}
+{"id": "ru_107", "lang": "ru", "label": "NONE", "split": "holdout", "text": "Нет риска при этой правке."}
+{"id": "ru_108", "lang": "ru", "label": "NONE", "split": "dev", "text": "Мы ещё не решили."}
+{"id": "ru_109", "lang": "ru", "label": "NONE", "split": "dev", "text": "По этому вопросу пока не договорились."}
+{"id": "ru_110", "lang": "ru", "label": "NONE", "split": "dev", "text": "Если будет время, посмотрим."}
+{"id": "ru_111", "lang": "ru", "label": "NONE", "split": "holdout", "text": "Привет, как дела?"}
+{"id": "ru_112", "lang": "ru", "label": "NONE", "split": "dev", "text": "Спасибо за быструю помощь."}
+{"id": "ru_113", "lang": "ru", "label": "NONE", "split": "holdout", "text": "В этом файле 320 строк."}
+{"id": "ru_114", "lang": "ru", "label": "NONE", "split": "dev", "text": "Что произойдёт, если пользователь нажмёт назад?"}
+{"id": "tr_001", "lang": "tr", "label": "DECISION", "split": "dev", "text": "SQLite kullanmaya karar verdik."}
+{"id": "tr_002", "lang": "tr", "label": "DECISION", "split": "holdout", "text": "Firebase yerine Room kullanacağız."}
+{"id": "tr_003", "lang": "tr", "label": "DECISION", "split": "dev", "text": "Compose için Material 3 seçtik."}
+{"id": "tr_004", "lang": "tr", "label": "DECISION", "split": "dev", "text": "XML'den Compose'a geçtik."}
+{"id": "tr_005", "lang": "tr", "label": "DECISION", "split": "holdout", "text": "Retrofit yerine Ktor kullanacağız."}
+{"id": "tr_006", "lang": "tr", "label": "DECISION", "split": "holdout", "text": "Artık Volley kullanmıyoruz, OkHttp seçtik."}
+{"id": "tr_007", "lang": "tr", "label": "DECISION", "split": "holdout", "text": "Eski parseri yeni motor ile değiştirdik."}
+{"id": "tr_008", "lang": "tr", "label": "DECISION", "split": "dev", "text": "Bulut senkronizasyonundan vazgeçip yerel kalıyoruz."}
+{"id": "tr_009", "lang": "tr", "label": "DECISION", "split": "dev", "text": "Kararlaştırdık ki testler her push'ta çalışsın."}
+{"id": "tr_010", "lang": "tr", "label": "DECISION", "split": "dev", "text": "İnternet yoksa yerel önbellek kullanacağız."}
+{"id": "tr_011", "lang": "tr", "label": "DECISION", "split": "dev", "text": "Son kararımız PostgreSQL oldu."}
+{"id": "tr_012", "lang": "tr", "label": "DECISION", "split": "holdout", "text": "Artık Java değil Kotlin kullanacağız."}
+{"id": "tr_013", "lang": "tr", "label": "DECISION", "split": "dev", "text": "Bu projede API anahtarı saklamamaya karar verdik."}
+{"id": "tr_014", "lang": "tr", "label": "DECISION", "split": "dev", "text": "Arayüz için tek sütun düzenini seçtik."}
+{"id": "tr_015", "lang": "tr", "label": "DECISION", "split": "dev", "text": "Bundan sonra JSON yerine Protobuf kullanacağız."}
+{"id": "tr_016", "lang": "tr", "label": "DECISION", "split": "dev", "text": "Eğer çevrimdışı mod açıksa Room kullanacağız."}
+{"id": "tr_017", "lang": "tr", "label": "DECISION", "split": "dev", "text": "Eski kütüphaneyi bıraktık, sıfır bağımlılıkla gidiyoruz."}
+{"id": "tr_018", "lang": "tr", "label": "DECISION", "split": "holdout", "text": "Loglama için lokal dosya seçtik."}
+{"id": "tr_019", "lang": "tr", "label": "DECISION", "split": "dev", "text": "Sadece debug APK derlemeye karar verdik."}
+{"id": "tr_020", "lang": "tr", "label": "DECISION", "split": "dev", "text": "Yeni mimaride repository katmanını kullanacağız."}
+{"id": "tr_021", "lang": "tr", "label": "TASK", "split": "dev", "text": "Giriş ekranını ekle."}
+{"id": "tr_022", "lang": "tr", "label": "TASK", "split": "dev", "text": "Parser hatasını düzelt."}
+{"id": "tr_023", "lang": "tr", "label": "TASK", "split": "dev", "text": "Belgeleri güncelle."}
+{"id": "tr_024", "lang": "tr", "label": "TASK", "split": "holdout", "text": "Eski dosyayı kaldır."}
+{"id": "tr_025", "lang": "tr", "label": "TASK", "split": "holdout", "text": "Yeni buton eklenmesi gerekiyor."}
+{"id": "tr_026", "lang": "tr", "label": "TASK", "split": "holdout", "text": "PDF desteği yapılmalı."}
+{"id": "tr_027", "lang": "tr", "label": "TASK", "split": "holdout", "text": "Testleri yazmamız lazım."}
+{"id": "tr_028", "lang": "tr", "label": "TASK", "split": "dev", "text": "Ayarlar sayfasını düzenleyebilir misin?"}
+{"id": "tr_029", "lang": "tr", "label": "TASK", "split": "holdout", "text": "Bu ekranı kontrol eder misin?"}
+{"id": "tr_030", "lang": "tr", "label": "TASK", "split": "dev", "text": "Hata mesajı ekranını ekle."}
+{"id": "tr_031", "lang": "tr", "label": "TASK", "split": "holdout", "text": "Hata yönetimi modülü eklenmeli."}
+{"id": "tr_032", "lang": "tr", "label": "TASK", "split": "dev", "text": "Kullanıcıya hata bildirimi göstermek gerekiyor."}
+{"id": "tr_033", "lang": "tr", "label": "TASK", "split": "dev", "text": "Bug raporlama formu oluşturmak istiyorum."}
+{"id": "tr_034", "lang": "tr", "label": "TASK", "split": "dev", "text": "Çökme günlüğü sayfası hazırlanmalı."}
+{"id": "tr_035", "lang": "tr", "label": "TASK", "split": "dev", "text": "Eğer bağlantı koparsa tekrar dene butonu ekle."}
+{"id": "tr_036", "lang": "tr", "label": "TASK", "split": "holdout", "text": "Dosya bozuksa uyarı mesajı göster."}
+{"id": "tr_037", "lang": "tr", "label": "TASK", "split": "dev", "text": "Eğer giriş başarısız olursa şifre sıfırlama bağlantısı ekle."}
+{"id": "tr_038", "lang": "tr", "label": "TASK", "split": "dev", "text": "Arama özelliği yarın yapılacak."}
+{"id": "tr_039", "lang": "tr", "label": "TASK", "split": "dev", "text": "Yedekleme ekranını hafta sonu yapacağız."}
+{"id": "tr_040", "lang": "tr", "label": "TASK", "split": "dev", "text": "Karanlık mod sonraki sürümde eklenecek."}
+{"id": "tr_041", "lang": "tr", "label": "TASK", "split": "dev", "text": "Login sayfası hazır değil."}
+{"id": "tr_042", "lang": "tr", "label": "TASK", "split": "dev", "text": "Testler henüz yapılmadı."}
+{"id": "tr_043", "lang": "tr", "label": "TASK", "split": "dev", "text": "PDF okuyucu tamamlanmadı."}
+{"id": "tr_044", "lang": "tr", "label": "TASK", "split": "holdout", "text": "Ayarlar ekranı eklenmedi."}
+{"id": "tr_045", "lang": "tr", "label": "TASK", "split": "dev", "text": "Bu sorun henüz çözülmedi."}
+{"id": "tr_046", "lang": "tr", "label": "TASK", "split": "holdout", "text": "Çeviri işi bitmedi."}
+{"id": "tr_047", "lang": "tr", "label": "TASK", "split": "holdout", "text": "Senkronizasyonu daha eklemedim."}
+{"id": "tr_048", "lang": "tr", "label": "TASK", "split": "dev", "text": "Hata ayıklamayı bitirmedik."}
+{"id": "tr_049", "lang": "tr", "label": "TASK", "split": "dev", "text": "Filtre çubuğunu düzeltmedik."}
+{"id": "tr_050", "lang": "tr", "label": "TASK", "split": "dev", "text": "Dil seçiciyi güncellemek istiyorum."}
+{"id": "tr_051", "lang": "tr", "label": "TASK", "split": "dev", "text": "Büyük dosya testini yap."}
+{"id": "tr_052", "lang": "tr", "label": "TASK", "split": "dev", "text": "Kod bloğu renklendirmesi ekle."}
+{"id": "tr_053", "lang": "tr", "label": "TASK", "split": "dev", "text": "Prompt kopyalama butonunu büyüt."}
+{"id": "tr_054", "lang": "tr", "label": "TASK", "split": "dev", "text": "Çıktı formatını iyileştirmeliyiz."}
+{"id": "tr_055", "lang": "tr", "label": "TASK", "split": "dev", "text": "ZIP açma güvenliğini kontrol et."}
+{"id": "tr_056", "lang": "tr", "label": "IN_PROGRESS", "split": "holdout", "text": "Veritabanı geçişi üzerinde çalışıyorum."}
+{"id": "tr_057", "lang": "tr", "label": "IN_PROGRESS", "split": "dev", "text": "Yeni arayüz tasarımı devam ediyor."}
+{"id": "tr_058", "lang": "tr", "label": "IN_PROGRESS", "split": "dev", "text": "Şu anda test paketini hazırlıyoruz."}
+{"id": "tr_059", "lang": "tr", "label": "BLOCKED", "split": "holdout", "text": "APK derlemesi eksik SDK yüzünden engellendi."}
+{"id": "tr_060", "lang": "tr", "label": "BLOCKED", "split": "dev", "text": "Gemini parseri örnek dosya beklendiği için beklemede."}
+{"id": "tr_061", "lang": "tr", "label": "BLOCKED", "split": "dev", "text": "Yayınlama işlemi imza anahtarına takıldı."}
+{"id": "tr_062", "lang": "tr", "label": "DONE", "split": "holdout", "text": "Giriş ekranı tamamlandı."}
+{"id": "tr_063", "lang": "tr", "label": "DONE", "split": "holdout", "text": "Parser hatası düzeltildi."}
+{"id": "tr_064", "lang": "tr", "label": "DONE", "split": "dev", "text": "Yeni buton eklendi."}
+{"id": "tr_065", "lang": "tr", "label": "DONE", "split": "dev", "text": "Migration işlemi yapıldı."}
+{"id": "tr_066", "lang": "tr", "label": "DONE", "split": "holdout", "text": "Arama özelliği artık çalışıyor."}
+{"id": "tr_067", "lang": "tr", "label": "DONE", "split": "dev", "text": "Çökme sorunu çözüldü."}
+{"id": "tr_068", "lang": "tr", "label": "DONE", "split": "dev", "text": "Bütün testler bitti."}
+{"id": "tr_069", "lang": "tr", "label": "DONE", "split": "dev", "text": "PDF okuyucuyu tamamladık."}
+{"id": "tr_070", "lang": "tr", "label": "DONE", "split": "dev", "text": "Dil çevirilerini düzelttik."}
+{"id": "tr_071", "lang": "tr", "label": "DONE", "split": "dev", "text": "Ayarlar menüsünü ekledim."}
+{"id": "tr_072", "lang": "tr", "label": "DONE", "split": "dev", "text": "Export işlemi hazır."}
+{"id": "tr_073", "lang": "tr", "label": "DONE", "split": "dev", "text": "Veritabanı şeması güncellendi."}
+{"id": "tr_074", "lang": "tr", "label": "DONE", "split": "holdout", "text": "Prompt ekranı düzgün çalışıyor."}
+{"id": "tr_075", "lang": "tr", "label": "DONE", "split": "holdout", "text": "ZIP testi başarıyla geçti."}
+{"id": "tr_076", "lang": "tr", "label": "DONE", "split": "dev", "text": "Hata mesajları artık görünüyor."}
+{"id": "tr_077", "lang": "tr", "label": "DONE", "split": "dev", "text": "Kod blokları temizlendi."}
+{"id": "tr_078", "lang": "tr", "label": "CANCEL", "split": "holdout", "text": "Firebase özelliği iptal edildi."}
+{"id": "tr_079", "lang": "tr", "label": "CANCEL", "split": "dev", "text": "Bulut yedeklemeden vazgeçtik."}
+{"id": "tr_080", "lang": "tr", "label": "CANCEL", "split": "holdout", "text": "Bu eski rapor artık gerekli değil."}
+{"id": "tr_081", "lang": "tr", "label": "CANCEL", "split": "dev", "text": "Otomatik güncelleme iptal."}
+{"id": "tr_082", "lang": "tr", "label": "CANCEL", "split": "dev", "text": "Bu butonu eklemeye gerek yok."}
+{"id": "tr_083", "lang": "tr", "label": "ERROR", "split": "dev", "text": "Uygulama açılışta çöküyor."}
+{"id": "tr_084", "lang": "tr", "label": "ERROR", "split": "dev", "text": "PDF dosyası açılmıyor."}
+{"id": "tr_085", "lang": "tr", "label": "ERROR", "split": "holdout", "text": "Kayıt sırasında hata veriyor."}
+{"id": "tr_086", "lang": "tr", "label": "ERROR", "split": "dev", "text": "Arama çubuğu çalışmıyor."}
+{"id": "tr_087", "lang": "tr", "label": "ERROR", "split": "dev", "text": "Export hâlâ çalışmıyor."}
+{"id": "tr_088", "lang": "tr", "label": "ERROR", "split": "dev", "text": "Giriş yine çalışmıyor."}
+{"id": "tr_089", "lang": "tr", "label": "ERROR", "split": "holdout", "text": "JSON okuma hata fırlatıyor."}
+{"id": "tr_090", "lang": "tr", "label": "ERROR", "split": "holdout", "text": "Büyük dosyada bellek hatası oluşuyor."}
+{"id": "tr_091", "lang": "tr", "label": "ERROR", "split": "dev", "text": "Ekran döndüğünde uygulama kapanıyor."}
+{"id": "tr_092", "lang": "tr", "label": "ERROR", "split": "dev", "text": "Bu sürümde ciddi bir sorun var."}
+{"id": "tr_093", "lang": "tr", "label": "ERROR", "split": "holdout", "text": "Veritabanı bozuldu."}
+{"id": "tr_094", "lang": "tr", "label": "ERROR", "split": "dev", "text": "Bağlantı butonu çalışmıyor."}
+{"id": "tr_095", "lang": "tr", "label": "RISK", "split": "holdout", "text": "Büyük dosyalarda bellek taşması riski var."}
+{"id": "tr_096", "lang": "tr", "label": "RISK", "split": "dev", "text": "Bu değişiklik veri kaybı tehlikesi taşıyor."}
+{"id": "tr_097", "lang": "tr", "label": "RISK", "split": "dev", "text": "Eski sürümle uyumsuzluk riski bulunuyor."}
+{"id": "tr_098", "lang": "tr", "label": "RISK", "split": "dev", "text": "Şifresiz kayıt güvenlik riski oluşturabilir."}
+{"id": "tr_099", "lang": "tr", "label": "GOAL", "split": "dev", "text": "Amacımız tamamen çevrimdışı çalışan bir uygulama."}
+{"id": "tr_100", "lang": "tr", "label": "GOAL", "split": "holdout", "text": "Ana hedef sıfır API anahtarı ile çalışmak."}
+{"id": "tr_101", "lang": "tr", "label": "GOAL", "split": "dev", "text": "Hedefimiz dört dilde yüksek doğruluk."}
+{"id": "tr_102", "lang": "tr", "label": "GOAL", "split": "dev", "text": "Asıl amaç hızlı ve güvenilir içe aktarma."}
+{"id": "tr_103", "lang": "tr", "label": "NONE", "split": "dev", "text": "Giriş ekranı hazır mı?"}
+{"id": "tr_104", "lang": "tr", "label": "NONE", "split": "holdout", "text": "Hangi veritabanını kullanalım?"}
+{"id": "tr_105", "lang": "tr", "label": "NONE", "split": "holdout", "text": "Hata yok."}
+{"id": "tr_106", "lang": "tr", "label": "NONE", "split": "dev", "text": "Sorun yok, her şey yolunda."}
+{"id": "tr_107", "lang": "tr", "label": "NONE", "split": "holdout", "text": "Risk yok."}
+{"id": "tr_108", "lang": "tr", "label": "NONE", "split": "dev", "text": "Henüz karar vermedik."}
+{"id": "tr_109", "lang": "tr", "label": "NONE", "split": "dev", "text": "Bu konuda anlaşmadık."}
+{"id": "tr_110", "lang": "tr", "label": "NONE", "split": "dev", "text": "Eğer zaman kalırsa bakarız."}
+{"id": "tr_111", "lang": "tr", "label": "NONE", "split": "dev", "text": "Merhaba, nasılsın?"}
+{"id": "tr_112", "lang": "tr", "label": "NONE", "split": "holdout", "text": "Teşekkür ederim, eline sağlık."}
+{"id": "tr_113", "lang": "tr", "label": "NONE", "split": "dev", "text": "Bu konuşmada 85 mesaj var."}
+{"id": "tr_114", "lang": "tr", "label": "NONE", "split": "dev", "text": "Eğer kullanıcı iptal ederse ne olur?"}

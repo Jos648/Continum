@@ -1,0 +1,84 @@
+name: Android Offline CI & APK
+
+on:
+  push:
+    paths:
+      - "core/**"
+      - "android/**"
+      - ".github/workflows/android-ci.yml"
+  pull_request:
+    paths:
+      - "core/**"
+      - ".github/workflows/android-ci.yml"
+  workflow_dispatch:
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Set up Gradle 8.10.2
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.10.2"
+
+      - name: Install Kotlin compiler for standalone core tests
+        run: |
+          KOTLIN_VERSION="2.0.21"
+          curl -fsSL "https://github.com/JetBrains/kotlin/releases/download/v${KOTLIN_VERSION}/kotlin-compiler-${KOTLIN_VERSION}.zip" -o /tmp/kotlin.zip
+          unzip -q /tmp/kotlin.zip -d /tmp
+          echo "/tmp/kotlinc/bin" >> "$GITHUB_PATH"
+
+      - name: Check offline/zero-AI source boundaries
+        run: |
+          set -e
+          if grep -rnE '^\s*import\s+(java\.net\.|javax\.net\.|okhttp3\.|retrofit2\.|io\.ktor\.|com\.google\.ai\.|com\.google\.genai\.)' core/src android/app/src; then
+            echo "ERROR: Forbidden network/AI import found"
+            exit 1
+          fi
+          if grep -rnE 'android\.permission\.INTERNET' android/app/src/main/AndroidManifest.xml | grep -v 'tools:node="remove"'; then
+            echo "ERROR: INTERNET permission is not allowed"
+            exit 1
+          fi
+
+      - name: Run core tests
+        run: |
+          set -e
+          mkdir -p core/build
+          kotlinc $(find core/src/main/kotlin core/src/test/kotlin -name '*.kt' | sort) -include-runtime -d core/build/core-test.jar
+          java -cp core/build/core-test.jar com.projectmemory.core.CoreTestsKt
+
+      - name: Lint and build debug APK
+        working-directory: android
+        run: gradle --no-daemon :app:lintDebug :app:assembleDebug
+
+      - name: Verify final APK has no INTERNET permission
+        run: |
+          set -e
+          APK_PATH="android/app/build/outputs/apk/debug/app-debug.apk"
+          test -f "$APK_PATH"
+          AAPT2=$(find "$ANDROID_HOME/build-tools" -name aapt2 | sort | tail -n 1)
+          echo "Inspecting permissions with $AAPT2"
+          PERMS=$("$AAPT2" dump permissions "$APK_PATH")
+          echo "$PERMS"
+          if echo "$PERMS" | grep -q "android.permission.INTERNET"; then
+            echo "ERROR: Final APK unexpectedly contains INTERNET permission!"
+            exit 1
+          fi
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: project-memory-debug-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk

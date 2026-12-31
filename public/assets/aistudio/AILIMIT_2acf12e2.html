@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Project Memory</title>
+<style>
+:root{--blue:#0a72d9;--sky:#9fc3e8;--ink:#141416;--mute:#7b7f87;--soft:#f1f2f4}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:'Inter Tight',system-ui,sans-serif;background:var(--sky);color:var(--ink)}
+#app{max-width:440px;margin:auto;height:100vh;height:100dvh;overflow:auto;position:relative}
+.scr{min-height:100%;padding:calc(env(safe-area-inset-top) + 22px) 18px calc(env(safe-area-inset-bottom) + 100px);display:flex;flex-direction:column;gap:12px}
+.blue{background:linear-gradient(180deg,#0569d3,#3d90de 45%,#a5c6e8);color:#fff}
+.white{background:#fff}
+h1{font-size:27px;line-height:1.15;letter-spacing:-.5px}h2{font-size:18px}
+.hero{font-size:40px;text-align:center;line-height:1;margin-top:8vh;letter-spacing:-1.5px}
+.serif,.pill{font-family:Georgia,serif}.hero .serif{font-style:italic;font-weight:400;display:block}
+.c{text-align:center}.sm{font-size:12px;opacity:.75}
+.sp{flex:1}
+button,input,select{font:inherit;color:inherit}
+button{border:0;background:none;cursor:pointer;min-height:44px}
+.btn{background:var(--ink);color:#fff;border-radius:30px;padding:14px;font-weight:600;width:100%}
+.btn:disabled{opacity:.4}
+.link{font-weight:600;width:100%}
+.pill{border:1.5px dashed currentColor;border-radius:30px;padding:10px 18px}
+.chips{display:flex;gap:8px;justify-content:center;white-space:nowrap;overflow:hidden}
+.chips .pill{font-size:13px}.chips .on{background:#c5ebfc}
+.opt{border:1.5px dashed #ffffff99;border-radius:24px;padding:14px 18px;text-align:start;display:flex;gap:12px;align-items:center}
+.opt.on{background:#fff;color:var(--ink);border-style:solid}
+.opt b{display:block}.opt small{opacity:.75}
+.ico{width:38px;height:38px;border-radius:50%;background:#ffffff33;display:grid;place-items:center;flex:none;font-weight:700}
+.on .ico{background:var(--blue);color:#fff}
+.ring{width:232px;height:232px;border-radius:50%;margin:4px auto;display:grid;place-content:center;text-align:center;background:radial-gradient(circle,#ffffff05 50%,#ffffff40);border:2px solid #7fe7ff99;box-shadow:0 0 35px #8ee8ff66}
+.ring strong{font-size:58px}
+.sheet{background:#fff;color:var(--ink);border-radius:30px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.card{background:var(--soft);color:var(--ink);border-radius:20px;padding:14px 16px;text-align:start;width:100%;display:block;overflow-wrap:anywhere}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.bar{height:6px;background:#dde1e6;border-radius:6px;margin-top:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),#22d9a5);transition:width .4s}
+input,select,textarea{width:100%;padding:13px 16px;border-radius:18px;border:1px solid #dde1e6;background:#fff;color:var(--ink)}
+textarea{height:260px;font:13px/1.5 monospace}
+nav{position:fixed;bottom:calc(env(safe-area-inset-bottom) + 12px);left:50%;transform:translateX(-50%);width:min(404px,calc(100% - 28px));background:var(--ink);color:#fff;border-radius:34px;display:flex;padding:6px}
+nav button{flex:1;display:flex;flex-direction:column;align-items:center;font-size:10px;opacity:.55}
+nav .on{opacity:1}nav .imp svg{background:#fff;color:var(--ink);border-radius:50%;padding:4px;width:32px;height:32px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#toast{position:fixed;top:calc(env(safe-area-inset-top) + 14px);left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:11px 18px;border-radius:30px;display:none;z-index:9;width:max-content;max-width:90%}
+#modal{position:fixed;inset:0;background:#0007;display:none;align-items:flex-end;justify-content:center;z-index:8}
+#modal .sheet{width:100%;max-width:440px;max-height:80%;overflow:auto;border-radius:30px 30px 0 0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div><div id="modal"></div><div id="toast" role="status"></div>
+<script>
+/* ===== I18N: English is the key; missing text falls back to English ===== */
+const LANGS={en:'English',az:'Azərbaycan',tr:'Türkçe',ru:'Русский',de:'Deutsch',fr:'Français',es:'Español',pt:'Português',it:'Italiano',ar:'العربية',zh:'中文',ja:'日本語',ko:'한국어',hi:'हिन्दी',uk:'Українська',fa:'فارسی',nl:'Nederlands',pl:'Polski',id:'Bahasa Indonesia',bn:'বাংলা'};
+const ROWS=`Let's set up~Gəlin quraq~Kuralım
+your AI memory.~AI yaddaşınızı.~AI hafızanızı.
+Connect your preferred AI engine and start preserving your project progress.~AI mühərrikinizi qoşun və layihə irəliləyişini qoruyun.~AI motorunuzu bağlayın ve proje ilerlemenizi koruyun.
+Get Started~Başla~Başla
+Configure Later~Sonra qur~Sonra ayarla
+Choose AI mode~AI rejimini seçin~AI modunu seçin
+Connect to an online AI provider through an API.~API ilə onlayn AI xidmətinə qoşulur.~API ile çevrim içi AI'a bağlanır.
+Local parsing, online AI for advanced analysis.~Lokal oxuma, dərin analiz üçün onlayn AI.~Yerel okuma, gelişmiş analiz için çevrim içi AI.
+On-device model, if compatible. Nothing is installed automatically.~Uyğun olsa, cihazda model. Heç nə avtomatik quraşdırılmır.~Uyumluysa cihazda model. Hiçbir şey otomatik kurulmaz.
+Select AI provider~Provayder seçin~Sağlayıcı seçin
+API configuration~API ayarları~API ayarları
+API Key~API açarı~API anahtarı
+Model~Model~Model
+API Endpoint~API ünvanı~API adresi
+Show / hide key~Açarı göstər / gizlət~Anahtarı göster / gizle
+Test Connection~Bağlantını yoxla~Bağlantıyı test et
+Testing…~Yoxlanılır…~Test ediliyor…
+Enter a key of at least 8 characters.~Ən azı 8 simvolluq açar daxil edin.~En az 8 karakterlik anahtar girin.
+Enter a valid https address.~Düzgün https ünvanı daxil edin.~Geçerli bir https adresi girin.
+Demo check passed. No real connection was made.~Demo yoxlama keçdi. Real bağlantı qurulmayıb.~Demo kontrol geçti. Gerçek bağlantı kurulmadı.
+The key stays in memory only. Android needs secure native storage.~Açar yalnız yaddaşda qalır. Android-də təhlükəsiz native saxlama lazımdır.~Anahtar yalnız bellekte kalır. Android'de güvenli depolama gerekir.
+Save configuration~Ayarı saxla~Ayarı kaydet
+Network settings~Şəbəkə ayarları~Ağ ayarları
+Wi-Fi Only~Yalnız Wi-Fi~Yalnız Wi-Fi
+Wi-Fi + Mobile Data~Wi-Fi + mobil data~Wi-Fi + mobil veri
+AI analysis needs internet. Saved projects work offline.~AI analizi internet tələb edir. Layihələr oflayn işləyir.~AI analizi internet ister. Projeler çevrim dışı çalışır.
+Online~Onlayn~Çevrim içi
+Offline~Oflayn~Çevrim dışı
+Continue~Davam et~Devam
+Back~Geri~Geri
+Your AI memory is ready.~AI yaddaşınız hazırdır.~AI hafızanız hazır.
+Enter Project Memory~Project Memory-yə keç~Project Memory'ye gir
+Not connected (demo)~Qoşulmayıb (demo)~Bağlı değil (demo)
+Hello, Developer~Salam, Developer~Merhaba, Developer
+Your projects never lose their memory.~Layihələriniz yaddaşını itirmir.~Projeleriniz hafızasını kaybetmez.
+Total Projects~Layihə sayı~Toplam proje
+Imported Conversations~İdxal olunan söhbətlər~İçe aktarılan sohbetler
+Last Activity~Son fəaliyyət~Son etkinlik
+Recent Projects~Son layihələr~Son projeler
+Import Conversation~Söhbət idxal et~Sohbet içe aktar
+Home~Ana səhifə~Ana sayfa
+Projects~Layihələr~Projeler
+Import~İdxal~İçe aktar
+Settings~Ayarlar~Ayarlar
+Choose files~Fayl seç~Dosya seç
+Remove~Sil~Kaldır
+Unsupported or too large (max 20 MB)~Dəstəklənmir və ya çox böyükdür (maks. 20 MB)~Desteklenmiyor veya çok büyük (en çok 20 MB)
+Analyze Conversation~Söhbəti analiz et~Sohbeti analiz et
+Demo simulation. Your files are not analyzed.~Demo simulyasiya. Fayllarınız analiz edilmir.~Demo simülasyonu. Dosyalarınız analiz edilmez.
+Reading conversation~Söhbət oxunur~Sohbet okunuyor
+Extracting messages~Mesajlar çıxarılır~Mesajlar çıkarılıyor
+Identifying decisions~Qərarlar müəyyən edilir~Kararlar belirleniyor
+Extracting code and links~Kod və linklər çıxarılır~Kod ve bağlantılar çıkarılıyor
+Detecting completed tasks~Bitmiş işlər tapılır~Biten işler bulunuyor
+Detecting pending tasks~Qalan işlər tapılır~Bekleyen işler bulunuyor
+Building project memory~Layihə yaddaşı qurulur~Proje hafızası oluşturuluyor
+View demo project~Demo layihəyə bax~Demo projeyi gör
+Create Project~Layihə yarat~Proje oluştur
+Project name~Layihənin adı~Proje adı
+Project Overview~Ümumi baxış~Genel bakış
+Main Objectives~Əsas məqsədlər~Ana hedefler
+Important Decisions~Vacib qərarlar~Önemli kararlar
+Completed Tasks~Bitmiş işlər~Tamamlanan işler
+Pending Tasks~Qalan işlər~Bekleyen işler
+Code References~Kod istinadları~Kod referansları
+Important Links~Vacib linklər~Önemli bağlantılar
+Conversation History~Söhbət tarixçəsi~Sohbet geçmişi
+Last Position~Son mövqe~Son konum
+Continuation Prompt~Davam promptu~Devam promptu
+Copy~Kopyala~Kopyala
+Copied~Kopyalandı~Kopyalandı
+Saved~Saxlanıldı~Kaydedildi
+AI Configuration~AI ayarları~AI ayarları
+Language~Dil~Dil
+Search~Axtar~Ara
+Storage~Yaddaş~Depolama
+About~Haqqında~Hakkında
+Reset Setup~Quraşdırmanı sıfırla~Kurulumu sıfırla`;
+const D={az:{},tr:{}};ROWS.split('\n').forEach(r=>{const[e,a,t]=r.split('~');D.az[e]=a;D.tr[e]=t});
+
+/* ===== STATE (API key is never persisted) ===== */
+const DEF={done:false,lang:'en',mode:'Cloud AI',prov:'Google Gemini',model:'',url:'',net:'Wi-Fi Only',made:[],imports:3};
+let S={...DEF};try{S={...DEF,...JSON.parse(localStorage.pm||'{}')}}catch(e){}
+const save=()=>{try{localStorage.pm=JSON.stringify(S)}catch(e){}};
+let view=S.done?'home':'wiz',step=1,key='',status='',files=[],prog=0,timer,pid=0,dest='ChatGPT';
+const t=s=>D[S.lang]?.[s]||s, $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ===== DEMO DATA ===== */
+const DEMO=[{n:'Shop App (demo)',d:'Mobile store with cart and checkout',p:68,u:'2026-12-24'},{n:'Portfolio Site (demo)',d:'Personal website redesign',p:35,u:'2026-12-20'}];
+const projects=()=>[...DEMO,...S.made];
+const SECTIONS=p=>p<2?[['Main Objectives',['Ship a working first version']],['Important Decisions',['Vanilla JS, no framework','SQLite for local data']],['Completed Tasks',['UI layout','Navigation']],['Pending Tasks',['Checkout form','Error states']],['Code References',['cart.js → addItem()']],['Important Links',['MDN Web Docs · developer.mozilla.org · Documentation · message #12 · Not read, access not checked']],['Conversation History',['Claude export (demo), 42 messages']],['Last Position',['Validating the checkout form']]]:[];
+
+/* ===== ICONS + UI PARTS ===== */
+const I={home:'M3 11l9-8 9 8v10H3z',proj:'M3 6h7l2 3h9v11H3z',imp:'M12 5v14M5 12h14',set:'M4 7h16M4 17h16M9 4v6M15 14v6'};
+const icon=n=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${I[n]}"/></svg>`;
+const btn=(a,l,c='btn')=>`<button class="${c}" data-a="${a}">${t(l)}</button>`;
+const opt=(a,on,ic,title,desc='')=>`<button class="opt ${on?'on':''}" data-a="${a}" aria-pressed="${on}"><span class="ico">${ic}</span><span><b>${t(title)}</b><small>${t(desc)}</small></span></button>`;
+const pcard=(p,i)=>`<button class="card" data-a="open:${i}"><span class="row"><b>${esc(p.n)}</b><span>${p.p}%</span></span><small>${esc(p.d)}</small><br><small class="sm">${p.u}</small><div class="bar"><i style="width:${p.p}%"></i></div></button>`;
+const netLine=()=>`<p class="c sm">● ${t(navigator.onLine?'Online':'Offline')}</p>`;
+
+/* ===== SETUP WIZARD ===== */
+function wizard(){
+ const next=btn('step:'+(step+1),'Continue'),back=btn('step:'+(step-1),'Back','link');
+ let h='';
+ if(step==1)return `<section class="scr white"><h1 class="hero">${t("Let's set up")}<span class="serif">${t('your AI memory.')}</span></h1><p class="c sm">${t('Connect your preferred AI engine and start preserving your project progress.')}</p><div class="sp"></div>${['Claude|ChatGPT|Gemini','PDF|JSON|Markdown|TXT','Code|Tasks|Links'].map(r=>`<div class="chips">${r.split('|').map((x,i)=>`<span class="pill ${i==1?'on':''}">${x}</span>`).join('')}</div>`).join('')}<div class="sp"></div>${btn('step:2','Get Started')}${btn('later','Configure Later','link')}${btn('langs',LANGS[S.lang],'link')}</section>`;
+ if(step==2)h=`<h1 class="c">${t('Choose AI mode')}</h1>`+[['Cloud AI','Connect to an online AI provider through an API.'],['Hybrid AI','Local parsing, online AI for advanced analysis.'],['Local AI (Experimental)','On-device model, if compatible. Nothing is installed automatically.']].map((m,i)=>opt('mode:'+m[0],S.mode==m[0],'☁⇄▣'[i],...m)).join('');
+ if(step==3)h=`<h1 class="c">${t('Select AI provider')}</h1>`+[['Google Gemini','Gemini API','G'],['OpenAI','OpenAI API','O'],['Anthropic Claude','Claude API','A'],['Custom API','OpenAI-compatible','+']].map(p=>opt('prov:'+p[0],S.prov==p[0],p[2],p[0],p[1])).join('');
+ if(step==4)h=`<h1 class="c">${t('API configuration')}</h1><p class="c">${esc(S.prov)}</p><input id="key" type="password" autocomplete="off" placeholder="${t('API Key')}" value="${esc(key)}">${btn('eye','Show / hide key','link')}<input id="model" placeholder="${t('Model')}" value="${esc(S.model)}">${S.prov=='Custom API'?`<input id="url" type="url" placeholder="${t('API Endpoint')}" value="${esc(S.url)}">`:''}${btn('test','Test Connection','pill')}<p class="c" role="status">${t(status)}</p>${btn('cfg','Save configuration','link')}<p class="c sm">${t('The key stays in memory only. Android needs secure native storage.')}</p>`;
+ if(step==5)h=`<h1 class="c">${t('Network settings')}</h1>${['Wi-Fi Only','Wi-Fi + Mobile Data'].map(n=>opt('net:'+n,S.net==n,'≋',n)).join('')}<p class="c sm">${t('AI analysis needs internet. Saved projects work offline.')}</p>${netLine()}`;
+ if(step==6)return `<section class="scr blue"><h1 class="c">${t('Your AI memory is ready.')}</h1><svg viewBox="0 0 300 120" style="width:100%;height:150px;flex:none"><path d="M0 110Q170 100 300 15V120H0Z" style="fill:#22e3a799;stroke:#7ff"/><path d="M270 0V120" stroke-dasharray="4"/></svg>${[t(S.mode),S.prov,t('Not connected (demo)'),t(S.net)].map(x=>`<div class="pill">✓ ${esc(x)}</div>`).join('')}<div class="sp"></div>${btn('finish','Enter Project Memory')}${back}</section>`;
+ return `<section class="scr blue"><p class="c sm">${step} / 6</p>${h}<div class="sp"></div>${next}${back}</section>`;
+}
+
+/* ===== MAIN SCREENS ===== */
+function prompt(){const p=projects()[pid];return `[DEMO] Continue this project in ${dest}.\nProject: ${p.n}\nOverview: ${p.d}\n`+SECTIONS(pid).map(([h,l])=>`\n## ${h}\n- ${l.join('\n- ')}`).join('')+'\n\nContinue from the last position. Do not redo completed tasks.'}
+const V={
+ home:()=>{const a=projects();return `<section class="scr blue"><div><h1>${t('Hello, Developer')}</h1><p class="sm">${t('Your projects never lose their memory.')}</p></div><div class="ring"><span>${t('Total Projects')}</span><strong>${a.length}</strong><span class="sm">${t('Imported Conversations')}: ${S.imports}</span></div><div class="sheet"><div class="row"><small>${t('Last Activity')}: 2026-12-24</small><small>○ ${t('Not connected (demo)')}</small></div>${btn('go:import','Import Conversation')}<h2>${t('Recent Projects')}</h2>${a.slice(0,2).map(pcard).join('')}</div></section>`},
+ projects:()=>`<section class="scr white"><h1>${t('Projects')}</h1>${projects().map(pcard).join('')}${btn('new','Create Project')}</section>`,
+ detail:()=>{const p=projects()[pid];return `<section class="scr white">${btn('go:projects','Back','pill')}<h1>${esc(p.n)}</h1><h2>${t('Project Overview')}</h2><div class="card">${esc(p.d)}<div class="bar"><i style="width:${p.p}%"></i></div></div>${SECTIONS(pid).map(([h,l])=>`<h2>${t(h)}</h2>${l.map(x=>`<div class="card">${x}</div>`).join('')}`).join('')}${btn('go:prompt','Continuation Prompt')}</section>`},
+ prompt:()=>`<section class="scr blue">${btn('open:'+pid,'Back','pill')}<h1>${t('Continuation Prompt')}</h1><select id="dest">${['ChatGPT','Claude','Gemini','Custom AI'].map(d=>`<option ${d==dest?'selected':''}>${d}</option>`).join('')}</select><textarea id="out" readonly dir="ltr">${esc(prompt())}</textarea>${btn('copy','Copy')}<button class="pill" data-a="exp:txt">TXT ↓</button><button class="pill" data-a="exp:md">Markdown ↓</button></section>`,
+ import:()=>`<section class="scr blue"><h1 class="c">${t('Import Conversation')}</h1><label class="opt c" style="flex-direction:column;padding:34px">${icon('imp')}<b>${t('Choose files')}</b><small>PDF · JSON · TXT · MD · HTML</small><input id="file" type="file" multiple accept=".pdf,.json,.txt,.md,.markdown,.html,.htm" hidden></label>${files.map((f,i)=>`<div class="card row"><span><b>${esc(f.name)}</b><br><small>${(f.size/1024).toFixed(1)} KB</small></span>${btn('rm:'+i,'Remove','pill')}</div>`).join('')}<div class="sp"></div><button class="btn" data-a="analyze" ${files.length?'':'disabled'}>${t('Analyze Conversation')}</button></section>`,
+ analysis:()=>`<section class="scr blue"><div class="ring"><strong>${Math.round(prog/7*100)}%</strong><span>DEMO</span></div><p class="c sm">${t('Demo simulation. Your files are not analyzed.')}</p>${['Reading conversation','Extracting messages','Identifying decisions','Extracting code and links','Detecting completed tasks','Detecting pending tasks','Building project memory'].map((s,i)=>`<div class="pill" style="opacity:${i<=prog?1:.4}">${i<prog?'✓':'○'} ${t(s)}</div>`).join('')}${prog==7?btn('open:0','View demo project'):''}</section>`,
+ settings:()=>`<section class="scr white"><h1>${t('Settings')}</h1>${[['step:2','AI Configuration',S.prov],['langs','Language',LANGS[S.lang]],['step:5','Network settings',t(S.net)]].map(r=>`<button class="card row" data-a="${r[0]}"><b>${t(r[1])}</b><small>${esc(r[2])}</small></button>`).join('')}<div class="card"><b>${t('Storage')}</b><br><small>localStorage: ${JSON.stringify(S).length} B</small></div><div class="card"><b>${t('About')}</b><br><small>Project Memory 0.1 (prototype)</small></div>${btn('reset','Reset Setup')}</section>`
+};
+
+/* ===== RENDER, MODALS, TOAST ===== */
+function render(top=true){
+ document.documentElement.lang=S.lang;document.documentElement.dir=['ar','fa'].includes(S.lang)?'rtl':'ltr';
+ const y=$('#app').scrollTop;
+ $('#app').innerHTML=view=='wiz'?wizard():V[view]()+`<nav>${[['home','Home','home'],['projects','Projects','proj'],['import','Import','imp'],['settings','Settings','set']].map(([v,l,i])=>`<button data-a="go:${v}" class="${v==view?'on':''} ${i=='imp'?'imp':''}">${icon(i)}${t(l)}</button>`).join('')}</nav>`;
+ $('#app').scrollTop=top?0:y;
+}
+function toast(m){const e=$('#toast');e.textContent=t(m);e.style.display='block';clearTimeout(e.x);e.x=setTimeout(()=>e.style.display='none',2200)}
+function modal(h){const m=$('#modal');m.innerHTML=h?`<div class="sheet">${h}<button data-a="close">✕</button></div>`:'';m.style.display=h?'flex':'none'}
+const langList=q=>Object.entries(LANGS).filter(([,n])=>n.toLowerCase().includes(q.toLowerCase())).map(([c,n])=>`<button class="card" data-a="lang:${c}">${n} ${c==S.lang?'✓':''}</button>`).join('');
+
+/* ===== ACTIONS ===== */
+const A={
+ step:v=>{view='wiz';step=+v;status=''},
+ go:v=>view=v, open:v=>{pid=+v;view='detail'},
+ mode:v=>S.mode=v, prov:v=>{if(S.prov!=v){key='';S.model='';status=''}S.prov=v}, net:v=>S.net=v,
+ later:()=>{S.done=true;view='home'}, finish:()=>{S.done=true;view='home'},
+ reset:()=>{S={...DEF,lang:S.lang,made:S.made};key='';view='wiz';step=1},
+ rm:v=>files.splice(+v,1),
+ analyze:()=>{view='analysis';prog=0;clearInterval(timer);timer=setInterval(()=>{if(++prog==7){clearInterval(timer);S.imports+=files.length;files=[];save()}if(view=='analysis')render(false)},700)}
+};
+document.addEventListener('click',e=>{
+ const el=e.target.closest('[data-a]');if(!el)return;
+ const s=el.dataset.a,i=s.indexOf(':'),a=i<0?s:s.slice(0,i),v=s.slice(i+1);
+ if(a=='eye'){const k=$('#key');k.type=k.type=='text'?'password':'text';return}
+ if(a=='test'){
+  if(key.trim().length<8)status='Enter a key of at least 8 characters.';
+  else if(S.prov=='Custom API'&&!/^https:\/\/\S+\.\S+/.test(S.url))status='Enter a valid https address.';
+  else{status='Testing…';setTimeout(()=>{if(status=='Testing…'){status='Demo check passed. No real connection was made.';render(false)}},900)}
+  return render(false)}
+ if(a=='cfg'){save();return toast('Saved')}
+ if(a=='copy'){const o=$('#out');(navigator.clipboard?navigator.clipboard.writeText(o.value):Promise.reject()).catch(()=>{o.select();document.execCommand('copy')}).finally(()=>toast('Copied'));return}
+ if(a=='exp'){const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([prompt()],{type:'text/plain'}));l.download='continuation.'+v;l.click();return}
+ if(a=='langs'){modal(`<h2>${t('Language')}</h2><input id="q" placeholder="${t('Search')}"><div id="ll">${langList('')}</div>`);return}
+ if(a=='lang'){S.lang=v;save();modal();return render(false)}
+ if(a=='new'){modal(`<h2>${t('Create Project')}</h2><input id="pn" maxlength="60" placeholder="${t('Project name')}">${btn('add','Create Project')}`);return}
+ if(a=='add'){const n=$('#pn').value.trim();if(!n)return $('#pn').focus();S.made.push({n,d:'',p:0,u:new Date().toISOString().slice(0,10)});save();modal();return render()}
+ if(a=='close')return modal();
+ A[a]?.(v);save();render(!['mode','prov','net','rm'].includes(a));
+});
+document.addEventListener('input',e=>{const{id,value}=e.target;
+ if(id=='key')key=value;if(id=='model'||id=='url')S[id]=value;
+ if(id=='q')$('#ll').innerHTML=langList(value)});
+document.addEventListener('change',e=>{
+ if(e.target.id=='dest'){dest=e.target.value;$('#out').value=prompt()}
+ if(e.target.id=='file'){for(const f of e.target.files){
+  if(/\.(pdf|json|txt|md|markdown|html?)$/i.test(f.name)&&f.size<=20971520)files.push(f);else toast('Unsupported or too large (max 20 MB)')}
+  render(false)}});
+addEventListener('online',()=>render(false));addEventListener('offline',()=>render(false));
+render();
+</script>
+</body>
+</html>
